@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "delivery_10711001",
+    "task_id": "10711001",
+    "domain": "delivery",
+    "scenario": "winner_refresh_update",
+    "branch_count": 3,
+    "max_retries": 1
+  },
+  {
+    "case_id": "delivery_10711002",
+    "task_id": "10711002",
+    "domain": "delivery",
+    "scenario": "absent_insert_conflict",
+    "branch_count": 3,
+    "max_retries": 2
+  }
+]
